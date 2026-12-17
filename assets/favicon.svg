@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" aria-hidden="true"><defs>
+ <radialGradient id="iconPlanet" cx=".29" cy=".22" r=".85"><stop stop-color="#fff"/><stop offset=".33" stop-color="#e7edf3"/><stop offset=".63" stop-color="#9aaabf"/><stop offset=".85" stop-color="#3a4b61"/><stop offset="1" stop-color="#152438"/></radialGradient>
+ <linearGradient id="iconRim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#d4e7f8"/><stop offset="1" stop-color="#587181" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="iconOrbit" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#346b9e" stop-opacity=".22"/><stop offset=".35" stop-color="#3fadc9"/><stop offset=".69" stop-color="#c3faff"/><stop offset="1" stop-color="#55c8eb"/></linearGradient>
+ </defs><rect width="220" height="220" rx="38" fill="#070e19"/>
+ <g transform="rotate(-32 110 110)"><path d="M16 110 A94 34 0 0 1 204 110" fill="none" stroke="url(#iconOrbit)" stroke-width="5" opacity=".65"/></g>
+ <circle cx="110" cy="110" r="58" fill="url(#iconPlanet)" stroke="url(#iconRim)" stroke-width="1.2"/>
+ <path d="M72 67 A58 58 0 0 0 74 155" fill="none" stroke="#f4f9ff" stroke-width="1.7" opacity=".65"/>
+ <g transform="rotate(-32 110 110)"><path d="M204 110 A94 34 0 0 1 16 110" fill="none" stroke="#40cce8" stroke-width="11" opacity=".12"/>
+ <path class="icon-front" d="M204 110 A94 34 0 0 1 16 110" fill="none" stroke="url(#iconOrbit)" stroke-width="5.2" stroke-linecap="round"/>
+ <circle cx="204" cy="110" r="9.8" fill="#5bddff" opacity=".2"/><circle cx="204" cy="110" r="4.6" fill="#f3fdff"/>
+ </g></svg>
